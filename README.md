@@ -1,16 +1,94 @@
-<h3 align="center">A passionate full stack programing from indonesia</h3>
+# 👋 Hey there, I'm LenZz21!
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lenzz21&label=Profile%20views&color=0e75b6&style=flat" alt="lenzz21" /> </p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Developer+%7C+Tech+Enthusiast;Always+Learning+New+Things;Building+Something+Creative](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Developer+%7C+Tech+Enthusiast;Always+Learning+New+Things;Building+Something+Creative)!" alt="Typing SVG" />
+\</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/lenzz21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="lenzz21" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/lenzzshan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="lenzzshan" height="30" width="40" /></a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=LenZz21&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=LenZz21\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/LenZz21?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/LenZz21?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />
+\</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=lenzz21&show_icons=true&locale=en&layout=compact" alt="lenzz21" /></p>
+## 🚀 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=lenzz21&" alt="lenzz21" /></p>
+- 💻 Passionate about technology and software development.
+- 🌱 Always learning and exploring new technologies.
+- 🔭 Interested in building creative and useful projects.
+- 🎯 Focused on improving my coding skills.
+- ⚡ Believe in learning something new every day.
+
+---
+
+## 💻 Programming Languages
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,cpp&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,cpp\&theme=dark)" />
+\</p>
+
+---
+
+## ⚙️ Frameworks & Libraries
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,react,nextjs,nodejs,express,bootstrap,tailwind,vue&theme=dark](https://skillicons.dev/icons?i=laravel,react,nextjs,nodejs,express,bootstrap,tailwind,vue\&theme=dark)" />
+\</p>
+
+---
+
+## 🗄️ Database & Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,git,github,vscode,figma\&theme=dark)" />
+\</p>
+
+---
+
+## 🧰 Development Environment
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=windows,linux,docker,postman,npm,vite&theme=dark](https://skillicons.dev/icons?i=windows,linux,docker,postman,npm,vite\&theme=dark)" />
+\</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=LenZz21&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=LenZz21\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LenZz21&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=LenZz21\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=LenZz21&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=LenZz21\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+---
+
+## 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/LenZz21/LenZz21/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/LenZz21/LenZz21/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/LenZz21](https://github.com/LenZz21)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 💫 Developer Quote
+
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Code.+Create.+Innovate.+Repeat.;Every+expert+was+once+a+beginner.;Keep+learning.+Keep+building.+Keep+growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1200\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Code.+Create.+Innovate.+Repeat.;Every+expert+was+once+a+beginner.;Keep+learning.+Keep+building.+Keep+growing)." alt="Developer Quote" /> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>⭐ Thanks for visiting my profile! ⭐\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+\</p>
